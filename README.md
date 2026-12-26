@@ -209,5 +209,6 @@ Through this project, I gained hands-on experience in working with real-world da
 
 **Technical Skills:** Python | SQL | Microsoft SQL Server | Power BI | Data Analytics
 
-- **LinkedIn:** [Add Your LinkedIn Profile]
-- **GitHub:** [Add Your GitHub Profile]
+- **LinkedIn:** www.linkedin.com/in/palak-soni-757527309
+
+
